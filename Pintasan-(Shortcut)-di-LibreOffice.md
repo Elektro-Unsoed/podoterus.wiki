@@ -1,1 +1,1 @@
-Memasukkan Shift+Enter. Kunci Enter key digunakan untuk "paragraf baru". Kombinasi Shift-Enter digunakan untuk menyatakan "baris baru, tetapi bukan paragraf baru."
+Memasukkan `Shift-Enter`. Kunci `Enter` key digunakan untuk "paragraf baru". Kombinasi `Shift-Enter` digunakan untuk menyatakan "baris baru, tetapi bukan paragraf baru."
