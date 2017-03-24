@@ -1,0 +1,3 @@
+Perangkat Lunak yang dibutuhkan
+1. [LibreOffice](https://www.libreoffice.org/)
+2. [Zotero Plugin for LibreOffice](https://www.zotero.org/support/word_processor_plugin_installation)
