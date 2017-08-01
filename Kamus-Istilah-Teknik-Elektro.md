@@ -1,2 +1,5 @@
 controller : pengendali
+
 microcontroller : mikrokontroler
+
+
